@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Mood Tracker</title>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <section>
+      <div class="heading">
+        <p>Hiii, <br />Siddhu !!!</p>
+      </div>
+      <div class="block">
+        <form id="loginform">
+          <p>Daily Mood Tracker <br/> 😀 🙂 😐 ☹️ 😢</p>
+          <br />
+          <div class="container">
+            <label for="date">Date :</label>
+            <input
+              id="date"
+              type="date"
+              placeholder="Select date"
+              required
+            /><br />
+
+            <label for="mood">Select mood:</label>
+            <select id="mood" name="mood" required>
+              <option value="">--Choose--</option>
+              <option value="happy">😊 Happy</option>
+              <option value="sad">😢 Sad</option>
+              <option value="angry">😠 Angry</option>
+              <option value="excited">😃 Excited</option>
+              <option value="calm">😌 Calm</option></select
+            ><br />
+            <label for="note">Short note :</label>
+            <input
+              id="reason"
+              type="text"
+              placeholder="Short reason"
+              required
+            /><br />
+            <input type="submit" value="Submit" />
+          </div>
+        </form>
+        <div class="history">
+          <p>Saved Moods</p>
+          <ul id="moodList"></ul>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

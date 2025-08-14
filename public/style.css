@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 60px;
+  font-family: "Caveat", cursive;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+.heading p {
+  font-size: 45px;
+}
+p {
+  font-size: 40px;
+}
+form {
+  padding: 10px;
+  display: block;
+  justify-content: center;
+  align-items: center;
+}
+input {
+  margin: 10px;
+}
+.block {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+label {
+  padding: 10px;
+}
+.container {
+  padding: 10px;
+}
+input,
+select {
+  border: none;
+  outline: none;
+  font-size: 20px;
+  border-bottom: 1px solid;
+}
+input[type="submit"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#delbtn {
+  background: transparent;
+  height: 40px;
+  outline: none;
+  border: none;
+  padding: 5px;
+}
+#btnimg:hover{
+  background-color: rgb(225, 225, 228);
+  padding: 5px;
+}
+#btnimg {
+  height: 20px;
+  border-radius: 100px;
+}
+li {
+  display: flex;
+}
